@@ -28,7 +28,8 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: latest
+          # Keep the LibSass-based theme on the validated Extended release.
+          hugo-version: '0.168.0'
           extended: true
 
       - name: Sync notes
